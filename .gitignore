@@ -1,0 +1,6 @@
+build/
+out/
+models/
+hall/tex/
+__pycache__/
+*.before-*
